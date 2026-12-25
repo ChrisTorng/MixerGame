@@ -1,5 +1,7 @@
 # MixerGame 混音遊戲
 
+![操作畫面](docs/project-preview.webp)
+
 [線上遊玩](https://christorng.idv.tw/MixerGame/src/)
 
 調整人聲、吉他、鋼琴、其他、貝斯與鼓組六軌音量，還原隱藏的目標混音並評分。支援播放、原版比較與隨機增益挑戰。
